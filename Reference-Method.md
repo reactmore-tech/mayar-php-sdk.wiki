@@ -14,7 +14,7 @@ Click save then test the URL to see the status of the Webhook URL.
 
 # Get History
 
-Parameter data:
+## Parameter data:
 | Parameter      | Type    | Description                              | Requirement Type |
 | -------------- | ------- | ---------------------------------------- | ---------------- |
 | page           | integer | ID of the user creating the board.       | Required         |
@@ -25,12 +25,12 @@ Parameter data:
 | type           | string  | type webhook event                       |                  |
 | urlDestination | string  |                                          |                  |
 
-Example Request
+## Example Request
 ```php
 $mayarId->webhookServices()->getWebhookHistory(["pageSize" => 2]);
 ```
 
-Response:
+## Response:
 ```json
 
 ```
