@@ -17,5 +17,3 @@ var_dump($mayarId->webhookServices()->setWebhookURL('https://example.mayar.com')
 var_dump($mayarId->webhookServices()->testWebhookURL('https://example.mayar.com'));
 ```
 
-## Method Reference
-
