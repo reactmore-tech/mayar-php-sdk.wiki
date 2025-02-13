@@ -1,18 +1,8 @@
 # Webhook
 Webhook provide a way for notifications to be delivered to an external web server whenever certain event occur in Mayar.
 
-### Add a New Webhook
-You can configure Webhooks via the Mayar dashboard, here are the steps:
-
-For starting using Mayar Webhook, you need account at https://mayar.id./ Please use https://web.mayar.club/ for testing
-
-Go to Integration -> Webhook page
-
-In the "URL Webhook" field, input the URL you got from a third-party integration platform (such as pipedream, zapier, or others) to trigger and send the webhook event
-
-Click save then test the URL to see the status of the Webhook URL.
-
 ## Get History
+This endpoint give all data webhook from mayar
 
 ### Parameter data:
 | Parameter      | Type    | Description                              | Requirement Type |
