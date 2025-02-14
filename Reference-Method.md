@@ -1,4 +1,4 @@
-# Webhook
+# **Webhook**
 Webhook provide a way for notifications to be delivered to an external web server whenever certain event occur in Mayar.
 
 ## Get History
@@ -50,7 +50,7 @@ $mayarId->webhookServices()->getWebhookHistory(["pageSize" => 2]);
 }
 ```
 
-## Register URL Hook
+## **Register URL Hook**
 Register your URL Hook for Webhook
 
 ### Parameter data:
@@ -73,7 +73,7 @@ $mayarId->webhookServices()->setWebhookURL('https://example.webhook.com');
 }
 ```
 
-## Test URL Hook
+## **Test URL Hook**
 Testing your URL Hook for Webhook
 
 ### Parameter data:
@@ -96,7 +96,7 @@ $mayarId->webhookServices()->setWebhookURL('https://example.webhook.com');
 }
 ```
 
-## Retry History
+## **Retry History**
 Testing your URL Hook for Webhook
 
 ### Parameter data:
