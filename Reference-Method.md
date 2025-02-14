@@ -49,3 +49,72 @@ $mayarId->webhookServices()->getWebhookHistory(["pageSize" => 2]);
   "page": 1
 }
 ```
+
+## Register URL Hook
+Register your URL Hook for Webhook
+
+### Parameter data:
+| Parameter      | Type    | Description                              | Requirement Type |
+| -------------- | ------- | ---------------------------------------- | ---------------- |
+| urlHook        | string  | Valid URL register webhook event.        | Required         |
+
+### Example Request
+```php
+$mayarId->webhookServices()->setWebhookURL('https://example.webhook.com');
+```
+
+### Response
+```json
+{
+  "success": true,
+  "message": "success",
+  "data": null,
+  "status_code": 200
+}
+```
+
+## Test URL Hook
+Testing your URL Hook for Webhook
+
+### Parameter data:
+| Parameter      | Type    | Description                              | Requirement Type |
+| -------------- | ------- | ---------------------------------------- | ---------------- |
+| urlHook        | string  | Valid URL register webhook event.        | Required         |
+
+### Example Request
+```php
+$mayarId->webhookServices()->setWebhookURL('https://example.webhook.com');
+```
+
+### Response
+```json
+{
+  "success": true,
+  "message": "success",
+  "data": null,
+  "status_code": 200
+}
+```
+
+## Retry History
+Testing your URL Hook for Webhook
+
+### Parameter data:
+| Parameter                | Type    | Description                 | Requirement Type |
+| -------------------------| ------- | --------------------------- | ---------------- |
+| $webhookHistoryId        | string  | ID of webhook event.        | Required         |
+
+### Example Request
+```php
+$mayarId->webhookServices()->retryWebhookURL('6185704c-ade6-4a69-90bd-89978059f877');
+```
+
+### Response
+```json
+{
+  "success": true,
+  "message": "success",
+  "data": null,
+  "status_code": 200
+}
+```
