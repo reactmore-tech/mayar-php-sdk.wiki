@@ -1,5 +1,5 @@
 # [Home](https://github.com/reactmore-tech/mayar-headless-api/wiki)
 # [Installations](https://github.com/reactmore-tech/mayar-headless-api/wiki/Installations)
 # [Method](https://github.com/reactmore-tech/mayar-headless-api/wiki/Reference-Method)
-* > [Webhook](https://github.com/reactmore-tech/mayar-headless-api/wiki/Reference-Method)
-* > [Customer](https://github.com/reactmore-tech/mayar-headless-api/wiki/Reference-Method)
+* [Webhook](https://github.com/reactmore-tech/mayar-headless-api/wiki/Reference-Method#webhook)
+* [Customer](https://github.com/reactmore-tech/mayar-headless-api/wiki/Reference-Method#customer)
