@@ -118,3 +118,6 @@ $mayarId->webhookServices()->retryWebhookURL('6185704c-ade6-4a69-90bd-89978059f8
   "status_code": 200
 }
 ```
+
+# **Request Payment**
+Make Request Payment.
